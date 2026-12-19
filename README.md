@@ -58,7 +58,7 @@ app/src/main/java/com/example/habitpulse/
 
 ## Running it
 
-1. Clone the repo and open the `HabitPulse2` folder in Android Studio
+1. Clone the repo and open the project folder in Android Studio
 2. Let Gradle sync
 3. Run on an emulator or device with Android 7.0 (API 24) or later
 
